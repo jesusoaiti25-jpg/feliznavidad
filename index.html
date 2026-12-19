@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Feliz Navidad ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="snow-bg"></canvas>
+
+  <!-- Guirnalda de luces superior -->
+  <div class="garland-lights" id="garland"></div>
+
+  <!-- ========================================================= -->
+  <!-- SECCIÓN 1: ARBOLITO ARRIBA + SOBRE Y CARTA ABAJO          -->
+  <!-- ========================================================= -->
+  <main class="stage" id="stage">
+    <!-- Arbolito de Navidad con Gatitos -->
+    <div class="top-tree-block">
+      <span class="pill-badge">
+        <span>🐾</span>
+        <span id="hero-subtitle">Un detalle especial para ti</span>
+      </span>
+
+      <h1 id="hero-title" class="tree-hero-title">
+        Feliz Navidad ✨
+      </h1>
+
+      <div class="tree-svg-wrap">
+        <div class="tree-glow-bg"></div>
+
+        <svg viewBox="0 0 400 440" class="tree-svg">
+          <defs>
+            <linearGradient id="pineGrad1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#2c7a56"/>
+              <stop offset="100%" stop-color="#143d2b"/>
+            </linearGradient>
+            <linearGradient id="pineGrad2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#246949"/>
+              <stop offset="100%" stop-color="#103223"/>
+            </linearGradient>
+            <linearGradient id="pineGrad3" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1e593e"/>
+              <stop offset="100%" stop-color="#0b2419"/>
+            </linearGradient>
+            <linearGradient id="trunkGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#4a2816"/>
+              <stop offset="50%" stop-color="#6e3d23"/>
+              <stop offset="100%" stop-color="#3b1f10"/>
+            </linearGradient>
+            <radialGradient id="goldStar" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fff8c9"/>
+              <stop offset="55%" stop-color="#ffd257"/>
+              <stop offset="100%" stop-color="#d98c1c"/>
+            </radialGradient>
+          </defs>
+
+          <!-- Sombra -->
+          <ellipse cx="200" cy="414" rx="135" ry="18" fill="rgba(0,0,0,0.45)"/>
+          <ellipse cx="200" cy="410" rx="112" ry="12" fill="#8f1d28" opacity="0.65"/>
+
+          <!-- Tronco -->
+          <rect x="177" y="345" width="46" height="64" rx="6" fill="url(#trunkGrad)"/>
+
+          <!-- Nivel inferior del pino -->
+          <path d="M200 185 C155 245, 95 305, 58 352 C110 366, 290 366, 342 352 C305 305, 245 245, 200 185 Z" fill="url(#pineGrad3)"/>
+
+          <!-- Gatito 1 -->
+          <g class="cat-peek-1">
+            <polygon points="88,284 82,262 103,273" fill="#2b262d"/>
+            <polygon points="114,273 128,258 126,281" fill="#2b262d"/>
+            <polygon points="90,281 86,267 99,274" fill="#f497a9"/>
+            <polygon points="116,274 125,264 124,279" fill="#f497a9"/>
+            <ellipse cx="107" cy="288" rx="22" ry="18" fill="#2b262d"/>
+            <circle cx="99" cy="287" r="4.5" fill="#ffd452"/>
+            <circle cx="115" cy="287" r="4.5" fill="#ffd452"/>
+            <circle cx="100" cy="287" r="2.3" fill="#120d14"/>
+            <circle cx="116" cy="287" r="2.3" fill="#120d14"/>
+            <circle cx="98.5" cy="285.5" r="1.1" fill="#ffffff"/>
+            <circle cx="114.5" cy="285.5" r="1.1" fill="#ffffff"/>
+            <polygon points="105,293 109,293 107,295.5" fill="#f497a9"/>
+            <path d="M90 301 Q107 308 124 301" stroke="#d93848" stroke-width="6" stroke-linecap="round" fill="none"/>
+          </g>
+
+          <!-- Nivel medio del pino -->
+          <path d="M200 112 C162 168, 114 222, 82 266 C132 280, 268 280, 318 266 C286 222, 238 168, 200 112 Z" fill="url(#pineGrad2)"/>
+
+          <!-- Gatito 2 -->
+          <g class="cat-peek-2">
+            <polygon points="274,200 272,178 290,190" fill="#e88a3c"/>
+            <polygon points="301,190 318,178 315,201" fill="#e88a3c"/>
+            <polygon points="277,197 275,183 287,191" fill="#ffc4b8"/>
+            <polygon points="303,191 314,183 312,198" fill="#ffc4b8"/>
+            <ellipse cx="295" cy="204" rx="21" ry="17" fill="#f2994a"/>
+            <path d="M295 188 L295 194 M289 190 L290 195 M301 190 L300 195" stroke="#b85d19" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="288" cy="203" r="4.2" fill="#231712"/>
+            <circle cx="303" cy="203" r="4.2" fill="#231712"/>
+            <circle cx="286.8" cy="201.5" r="1.4" fill="#ffffff"/>
+            <circle cx="301.8" cy="201.5" r="1.4" fill="#ffffff"/>
+            <ellipse cx="283" cy="208" rx="3" ry="1.8" fill="#ff9e9e" opacity="0.7"/>
+            <ellipse cx="308" cy="208" rx="3" ry="1.8" fill="#ff9e9e" opacity="0.7"/>
+            <polygon points="293,208 297,208 295,210.5" fill="#d9534f"/>
+          </g>
+
+          <!-- Nivel superior del pino -->
+          <path d="M200 50 C172 98, 136 144, 112 182 C152 194, 248 194, 288 182 C264 144, 228 98, 200 50 Z" fill="url(#pineGrad1)"/>
+
+          <!-- Gatito 3 -->
+          <g class="cat-peek-3">
+            <ellipse cx="152" cy="144" rx="18" ry="15" fill="#fff8ef"/>
+            <polygon points="137,134 134,117 148,127" fill="#fff8ef"/>
+            <polygon points="157,127 170,117 167,134" fill="#fff8ef"/>
+            <circle cx="146" cy="143" r="3.6" fill="#2b2129"/>
+            <circle cx="159" cy="143" r="3.6" fill="#2b2129"/>
+            <circle cx="145" cy="141.8" r="1.2" fill="#ffffff"/>
+            <circle cx="158" cy="141.8" r="1.2" fill="#ffffff"/>
+            <polygon points="151,147 154,147 152.5,149" fill="#f28b9c"/>
+          </g>
+
+          <!-- Guirnaldas -->
+          <path d="M132 162 Q200 192 268 162" stroke="#f5c35b" stroke-width="3" stroke-dasharray="4 4" fill="none" opacity="0.85"/>
+          <path d="M102 242 Q200 282 298 242" stroke="#f5c35b" stroke-width="3.5" stroke-dasharray="5 5" fill="none" opacity="0.85"/>
+          <path d="M76 326 Q200 368 324 326" stroke="#f5c35b" stroke-width="4" stroke-dasharray="5 5" fill="none" opacity="0.85"/>
+
+          <!-- Esferas y luces -->
+          <circle cx="185" cy="115" r="7" fill="#e63946"/>
+          <circle cx="222" cy="138" r="6.5" fill="#ffd166" class="tree-light-a"/>
+          <circle cx="174" cy="168" r="7.5" fill="#4cc9f0" class="tree-light-b"/>
+          <circle cx="235" cy="172" r="7" fill="#e63946"/>
+
+          <circle cx="145" cy="218" r="8.5" fill="#ffd166" class="tree-light-c"/>
+          <circle cx="198" cy="210" r="8" fill="#e63946"/>
+          <circle cx="248" cy="232" r="8.5" fill="#72efdd" class="tree-light-a"/>
+          <circle cx="170" cy="256" r="7.5" fill="#ff9f1c"/>
+
+          <circle cx="135" cy="312" r="9.5" fill="#e63946"/>
+          <circle cx="188" cy="298" r="9" fill="#ffd166" class="tree-light-b"/>
+          <circle cx="236" cy="316" r="9.5" fill="#4cc9f0" class="tree-light-c"/>
+          <circle cx="284" cy="302" r="8.5" fill="#e63946"/>
+          <circle cx="162" cy="342" r="8" fill="#ffd166" class="tree-light-a"/>
+          <circle cx="256" cy="342" r="8" fill="#ff9f1c"/>
+
+          <!-- Estrella -->
+          <g class="tree-star">
+            <polygon
+              points="200,14 209,34 231,36 214,50 219,71 200,60 181,71 186,50 169,36 191,34"
+              fill="url(#goldStar)"
+              stroke="#fff4b8"
+              stroke-width="1.5"
+            />
+          </g>
+
+          <!-- Cajitas decorativas al pie -->
+          <g transform="translate(115, 368)">
+            <rect x="0" y="8" width="42" height="32" rx="4" fill="#c92a3e"/>
+            <rect x="-2" y="3" width="46" height="8" rx="3" fill="#e0354b"/>
+            <rect x="17" y="3" width="8" height="37" fill="#f5c35b"/>
+          </g>
+          <g transform="translate(242, 372)">
+            <rect x="0" y="7" width="38" height="29" rx="4" fill="#1d6f50"/>
+            <rect x="-2" y="2" width="42" height="7" rx="3" fill="#278a65"/>
+            <rect x="15" y="2" width="7" height="34" fill="#ffd166"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Sobre y Cartita debajo del árbol -->
+    <p class="hint">Toca el sello dorado para abrir tu tarjeta</p>
+
+    <div class="envelope-wrap" id="envelope">
+      <div class="envelope-back"></div>
+
+      <article class="letter">
+        <div class="letter-top">
+          <div class="letter-header">Regalo para ti</div>
+          <div class="letter-to" id="card-to">Para alguien muy especial</div>
+        </div>
+
+        <p class="letter-body" id="card-msg">
+          Que la magia de esta Navidad ilumine cada rincón de tu hogar con paz, alegría y momentos inolvidables junto a quienes más quieres. ¡Feliz Navidad y próspero Año Nuevo!
+        </p>
+
+        <div class="letter-bottom">
+          <div class="letter-sign" id="card-from">Con mucho cariño ✨</div>
+          <button class="anim-btn" id="open-anim-btn" type="button">Animación y Notitas ✨</button>
+        </div>
+      </article>
+
+      <div class="envelope-front">
+        <div class="pocket-left"></div>
+        <div class="pocket-right"></div>
+        <div class="pocket-bottom"></div>
+      </div>
+
+      <div class="flap"></div>
+      <div class="wax-seal">❄</div>
+    </div>
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- SECCIÓN 2: ANIMACIÓN 3D ASCII + REGALOS Y NOTITAS         -->
+  <!-- ========================================================= -->
+  <section class="ascii-overlay" id="ascii-overlay" aria-hidden="true">
+
+    <!-- Bloque A: Animación 3D ASCII de Mapaches -->
+    <div class="ascii-hero">
+      <div class="ascii-frame">
+        <canvas id="ascii-canvas" width="740" height="784"></canvas>
+      </div>
+
+      <button class="scroll-cue" id="scroll-gifts-btn" type="button">
+        <span>Desliza para abrir tus regalos y notitas</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Bloque B: Sector de Regalos con Fotos y Notitas -->
+    <div id="gifts-view" class="gifts-section">
+      <div class="section-divider"></div>
+
+      <div class="gifts-header">
+        <div class="pill-badge">
+          <span>✨</span>
+          <span id="gifts-counter">0 de 6 regalos abiertos</span>
+        </div>
+        <h2 class="gifts-title">Abre tus regalos uno por uno</h2>
+        <p class="gifts-subtitle">
+          Toca cada caja para descubrir la foto y la notita que guarda adentro.
+        </p>
+      </div>
+
+      <!-- Cuadrícula de Regalos / Notitas -->
+      <div id="gifts-grid" class="gifts-grid"></div>
+
+      <!-- Controles inferiores -->
+      <div class="gifts-footer-actions">
+        <button id="rewrap-btn" onclick="rewrapAllGifts()" class="pill-nav-btn view-hidden" type="button">
+          🎀 Volver a envolver regalos
+        </button>
+
+        <button class="btn-videitos" id="open-videos-btn" type="button">
+          <span>🎬</span>
+          <span>Videitos</span>
+        </button>
+
+        <button class="back-card-btn" id="back-card-btn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 12H5"></path>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Volver a la carta</span>
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECCIÓN 3: VIDEITOS NAVIDEÑOS (vid.1.mp4 → vid.4.mp4)     -->
+  <!-- ========================================================= -->
+  <section class="videos-overlay" id="videos-overlay" aria-hidden="true">
+    <div class="videos-container">
+      <div class="videos-top-bar">
+        <button class="pill-nav-btn" id="back-to-gifts-btn" type="button">
+          <span>←</span>
+          <span>Volver a las notitas</span>
+        </button>
+
+        <span class="pill-badge" id="video-step-badge">Video 1 de 4</span>
+      </div>
+
+      <div class="videos-header">
+        <h2 class="videos-title">Tus Videitos Especiales </h2>
+        <p class="videos-subtitle">
+          
+      </div>
+
+      <!-- Barra de progreso de la secuencia -->
+      <div class="video-progress-track" id="video-progress-track"></div>
+
+      <!-- Tarjeta Principal del Reproductor (formato vertical sin barras negras) -->
+      <div class="video-cinema-card">
+        <div class="video-card-glow"></div>
+
+        <div class="video-player-frame">
+          <video id="main-video-player" controls playsinline preload="metadata">
+            <source src="vid/vid.1.mp4" type="video/mp4" />
+            Tu navegador no soporta la reproducción de video.
+          </video>
+        </div>
+
+        <div class="video-card-meta">
+          <div class="video-meta-text">
+            <span class="video-meta-tag" id="video-card-tag">Momento #1</span>
+            <h3 class="video-meta-title" id="video-card-title">Primer videito especial</h3>
+            <p class="video-meta-desc" id="video-card-desc">Dale play para comenzar esta pequeña colección hecha para ti. ✨</p>
+          </div>
+
+          <div class="video-nav-controls">
+            <button class="video-ctrl-btn" id="prev-video-btn" type="button">← Anterior</button>
+            <button class="video-ctrl-btn primary" id="next-video-btn" type="button">Siguiente →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini tarjetas selectoras (1 al 4) -->
+      <div class="video-playlist-grid" id="video-playlist-grid"></div>
+    </div>
+
+    <!-- GRAN FINAL: ANIMACIÓN PROFESIONAL DE ¡FELIZ NAVIDAD! -->
+    <div class="finale-overlay view-hidden" id="finale-overlay">
+      <div class="finale-rings"></div>
+      <div class="finale-content">
+        <div class="finale-ornament">✦ ❄ ✦</div>
+        <div class="finale-script">¡Feliz Navidad!</div>
+        <h2 class="finale-heading">Que la magia, el amor y la alegría iluminen tu vida hoy y siempre</h2>
+        <p class="finale-sub">
+          Gracias por llegar hasta el final de esta sorpresa. Cada foto, notita y videito fue hecho con muchísimo cariño para ti. ✨
+        </p>
+
+        <div class="finale-actions">
+          <button class="btn-videitos" id="replay-videos-btn" type="button">
+            <span>↺</span>
+            <span>Ver videitos otra vez</span>
+          </button>
+          <button class="back-card-btn" id="finale-home-btn" type="button">
+            <span>←</span>
+            <span>Volver al inicio</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- MODAL PARA VER UNA NOTITA EN GRANDE                       -->
+  <!-- ========================================================= -->
+  <div id="lightbox-modal" class="lightbox-modal view-hidden" onclick="closeLightbox(event)">
+    <div class="lightbox-box" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" class="lightbox-close" type="button">✕</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="Recuerdo" />
+      </div>
+      <span id="lightbox-tag" class="lightbox-tag"></span>
+      <h3 id="lightbox-title" class="lightbox-title"></h3>
+      <p id="lightbox-message" class="lightbox-message"></p>
+    </div>
+  </div>
+
+  <script src="raccoons-ascii.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
